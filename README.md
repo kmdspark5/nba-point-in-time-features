@@ -1,22 +1,36 @@
-# NBA Point-in-Time Team Features — Free Sample
+# NBA Point-in-Time Features — Leak-Free Pre-Game Features
 
-Leak-free, pre-game team features for NBA totals modeling: every row is computed only from games played BEFORE tip-off, so models trained on it do not leak future information.
+ML-ready NBA features computed **only from games played before each game** — no leakage, no same-game information, no actual minutes. Team version: 56 features per game (28 per team). Player version: 32 features per player-game. If you train on these, your validation numbers mean something.
 
-## Free sample
-79 games from the 2026-27 season (56 features per game) are published as a free dataset on Kaggle:
-https://www.kaggle.com/datasets/kmdspark5/nba-point-in-time-team-features-sample-2026-27
+## Free samples (2026-27, through Dec 14, 2026)
 
-A runnable demo notebook (Gradient Boosting baseline, honest metrics):
-https://www.kaggle.com/code/kmdspark5/predicting-nba-totals-with-leak-free-features
+Same format as the full products, row for row:
 
-## Full dataset
-4,372 games, 2022-23 through 2026-27, with data dictionary and example notebook:
-https://kmdspark5.gumroad.com/l/pisdro
+- **Team sample — 224 games:** https://www.kaggle.com/datasets/kmdspark5/nba-point-in-time-team-features-sample-2026-27
+- **Player sample — 7,965 player-games, 478 players:** https://www.kaggle.com/datasets/kmdspark5/nba-player-point-in-time-features-free-sample
 
-Also available: a 3-season walk-forward backtest of model predictions vs closing lines (3,216 games):
-https://kmdspark5.gumroad.com/l/vkoul
+## Notebooks (run them before you buy anything)
 
-Use code LAUNCH25 for 25% off until November 30, 2026.
+- **Which player stats can you predict before tip-off?** Assists 90.5% within ±3, rebounds 80.2%, points 63.2% within ±5 — and why minutes are the ceiling: https://www.kaggle.com/code/kmdspark5/which-player-stats-can-you-predict-before-tip-off
+- **Predicting NBA totals with leak-free features** (demo): https://www.kaggle.com/code/kmdspark5/predicting-nba-totals-with-leak-free-features
+- **Does a leak-free model still work in 2026-27?** https://www.kaggle.com/code/kmdspark5/nba-2026-27-does-a-leak-free-model-still-work
 
-## Honest benchmark
-Default Gradient Boosting trained on the full dataset scores RMSE 19.56 / MAE 15.56 / 39.2% within ±10 points on the 2025-26 season. This is research material, not betting advice.
+## Honest benchmarks (chronological evaluation)
+
+- Team totals, train 2022-23..2024-25, test full 2025-26: **RMSE 19.41 · MAE 15.47 · 40.2% within ±10 points**
+- Player stats, same split: points 64.0% within ±5 (RMSE 6.01) · rebounds 80.9% within ±3 (RMSE 2.49) · assists 90.9% within ±3 (RMSE 1.83)
+
+A leak-free model does not beat the closing line by magic, and these datasets do not claim otherwise. What they give you is features you can trust in validation.
+
+## Full datasets — December sale, 40% off through Dec 31, 2026
+
+Discount is applied at the link (no code to type):
+
+- **Player — 109,166 player-games, 32 features:** $19 → $11.40 — https://kmdspark5.gumroad.com/l/beott/DEC40
+- **Team — 4,521 games, 56 features:** $19 → $11.40 — https://kmdspark5.gumroad.com/l/pisdro/DEC40
+- **Extended team — 22,203 games back to 2005-06:** $39 → $23.40 — https://kmdspark5.gumroad.com/l/remvgn/DEC40
+- **Walk-forward backtest vs closing lines — 3 seasons, 3,216 games:** $12 → $7.20 — https://kmdspark5.gumroad.com/l/vkoul/DEC40
+
+Full products include the data dictionary, example notebook and benchmark. Updates through the season are free for buyers.
+
+Regular season only. Source: NBA.com box-score data (public mirror via Kaggle eoinamoore). This is a research and modeling resource — not betting advice.
