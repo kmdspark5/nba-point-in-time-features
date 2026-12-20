@@ -2,16 +2,17 @@
 
 ML-ready NBA features computed **only from games played before each game** — no leakage, no same-game information, no actual minutes. Team version: 56 features per game (28 per team). Player version: 32 features per player-game. If you train on these, your validation numbers mean something.
 
-## Free samples (2026-27, through Dec 17, 2026)
+## Free samples (2026-27, through Dec 18, 2026)
 
 Same format as the full products, row for row:
 
-- **Team sample — 242 games:** https://www.kaggle.com/datasets/kmdspark5/nba-point-in-time-team-features-sample-2026-27
-- **Player sample — 8,385 player-games, 479 players:** https://www.kaggle.com/datasets/kmdspark5/nba-player-point-in-time-features-free-sample
+- **Team sample — 254 games:** https://www.kaggle.com/datasets/kmdspark5/nba-point-in-time-team-features-sample-2026-27
+- **Player sample — 8,634 player-games, 479 players:** https://www.kaggle.com/datasets/kmdspark5/nba-player-point-in-time-features-free-sample
+- **Same samples on Hugging Face:** https://huggingface.co/datasets/kmdspark5/nba-point-in-time-team-features-sample and https://huggingface.co/datasets/kmdspark5/nba-player-point-in-time-features-sample
 
 ## Notebooks (run them before you buy anything)
 
-- **Which player stats can you predict before tip-off?** Assists 90.6% within ±3, rebounds 80.2%, points 63.6% within ±5 — and why minutes are the ceiling: https://www.kaggle.com/code/kmdspark5/which-player-stats-can-you-predict-before-tip-off
+- **Which player stats can you predict before tip-off?** Assists 90.7% within ±3, rebounds 80.2%, points 63.7% within ±5 — and why minutes are the ceiling: https://www.kaggle.com/code/kmdspark5/which-player-stats-can-you-predict-before-tip-off
 - **Predicting NBA totals with leak-free features** (demo): https://www.kaggle.com/code/kmdspark5/predicting-nba-totals-with-leak-free-features
 - **Does a leak-free model still work in 2026-27?** https://www.kaggle.com/code/kmdspark5/nba-2026-27-does-a-leak-free-model-still-work
 - **The Ceiling Is Minutes: Predicting Playing Time:** https://www.kaggle.com/code/kmdspark5/the-ceiling-is-minutes-predicting-playing-time
@@ -27,11 +28,11 @@ A leak-free model does not beat the closing line by magic, and these datasets do
 
 Sale prices are shown at each link — no code needed:
 
-- **Player — 109,586 player-games, 32 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/beott
-- **Team — 4,539 games, 56 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/pisdro
-- **Extended team — 22,221 games back to 2005-06:** $39 → $11.99 — https://kmdspark5.gumroad.com/l/remvgn
+- **Player — 109,835 player-games, 32 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/beott
+- **Team — 4,551 games, 56 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/pisdro
+- **Extended team — 22,233 games back to 2005-06:** $39 → $11.99 — https://kmdspark5.gumroad.com/l/remvgn
 - **Walk-forward backtest vs closing lines — 3 seasons, 3,216 games:** $12 → $3.99 — https://kmdspark5.gumroad.com/l/vkoul
 
-Full products include the data dictionary, example notebook and benchmark. Updates through the season are free for buyers. Data through Dec 17, 2026. Updated Dec 19, 2026.
+Full products include the data dictionary, example notebook and benchmark. Updates through the season are free for buyers. Data through Dec 18, 2026. Updated Dec 20, 2026.
 
-Regular season only. Source: NBA.com box-score data (public mirror via Kaggle eoinamoore). This is a research and modeling resource — not betting advice.
+Regular season only. Source: NBA.com box-score data (public mirror via Kaggle eoinamoore). This is a research dataset, not betting advice.
