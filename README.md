@@ -36,3 +36,6 @@ Sale prices are shown at each link — no code needed:
 Full products include the data dictionary, example notebook and benchmark. Updates through the season are free for buyers. Data through Dec 19, 2026. Updated Dec 20, 2026.
 
 Regular season only. Source: NBA.com box-score data (public mirror via Kaggle eoinamoore). This is a research dataset, not betting advice.
+
+Free 2026-27 sample on Gumroad too (268 team games + 8,917 player-games / 480 players, through Dec 20): https://kmdspark5.gumroad.com/l/tzkldl
+
