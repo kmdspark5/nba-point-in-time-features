@@ -2,12 +2,12 @@
 
 ML-ready NBA features computed **only from games played before each game** — no leakage, no same-game information, no actual minutes. Team version: 56 features per game (28 per team). Player version: 32 features per player-game. If you train on these, your validation numbers mean something.
 
-## Free samples (2026-27, through Dec 19, 2026)
+## Free samples (2026-27, through Dec 21, 2026)
 
 Same format as the full products, row for row:
 
-- **Team sample — 258 games:** https://www.kaggle.com/datasets/kmdspark5/nba-point-in-time-team-features-sample-2026-27
-- **Player sample — 8,713 player-games, 479 players:** https://www.kaggle.com/datasets/kmdspark5/nba-player-point-in-time-features-free-sample
+- **Team sample — 278 games:** https://www.kaggle.com/datasets/kmdspark5/nba-point-in-time-team-features-sample-2026-27
+- **Player sample — 9,133 player-games, 481 players:** https://www.kaggle.com/datasets/kmdspark5/nba-player-point-in-time-features-free-sample
 - **Same samples on Hugging Face:** https://huggingface.co/datasets/kmdspark5/nba-point-in-time-team-features-sample and https://huggingface.co/datasets/kmdspark5/nba-player-point-in-time-features-sample
 
 ## Notebooks (run them before you buy anything)
@@ -28,14 +28,14 @@ A leak-free model does not beat the closing line by magic, and these datasets do
 
 Sale prices are shown at each link — no code needed:
 
-- **Player — 109,914 player-games, 32 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/beott
-- **Team — 4,555 games, 56 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/pisdro
-- **Extended team — 22,237 games back to 2005-06:** $39 → $11.99 — https://kmdspark5.gumroad.com/l/remvgn
+- **Player — 110,334 player-games, 32 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/beott
+- **Team — 4,575 games, 56 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/pisdro
+- **Extended team — 22,257 games back to 2005-06:** $39 → $11.99 — https://kmdspark5.gumroad.com/l/remvgn
 - **Walk-forward backtest vs closing lines — 3 seasons, 3,216 games:** $12 → $3.99 — https://kmdspark5.gumroad.com/l/vkoul
 
-Full products include the data dictionary, example notebook and benchmark. Updates through the season are free for buyers. Data through Dec 19, 2026. Updated Dec 20, 2026.
+Full products include the data dictionary, example notebook and benchmark. Updates through the season are free for buyers. Data through Dec 21, 2026. Updated Dec 21, 2026.
 
 Regular season only. Source: NBA.com box-score data (public mirror via Kaggle eoinamoore). This is a research dataset, not betting advice.
 
-Free 2026-27 sample on Gumroad too (268 team games + 8,917 player-games / 480 players, through Dec 20): https://kmdspark5.gumroad.com/l/tzkldl
+Free 2026-27 sample on Gumroad too (278 team games + 9,133 player-games / 481 players, through Dec 20): https://kmdspark5.gumroad.com/l/tzkldl
 
