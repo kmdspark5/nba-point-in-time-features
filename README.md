@@ -37,4 +37,4 @@ Full products include the data dictionary, example notebook and benchmark. Updat
 
 Regular season only. Source: NBA.com box-score data (public mirror via Kaggle eoinamoore). This is a derived feature set, not raw NBA data.
 
-Free 2026-27 sample on Gumroad too (309 team games + 9,793 player-games / 486 players, through Dec 26, 2026): https://kmdspark5.gumroad.com/l/bwlyhb
+Free 2026-27 sample on Gumroad too (309 team games + 9,793 player-games / 486 players, through Dec 26, 2026): https://kmdspark5.gumroad.com/l/tzkldl
