@@ -24,14 +24,14 @@ Same format as the full products, row for row:
 
 A leak-free model does not beat the closing line by magic, and these datasets do not claim otherwise. What they give you is features you can trust in validation.
 
-## Full datasets — Bargain Sale — up to 70% off through Dec 31, 2026, no code needed
+## Full datasets — Bargain Sale — up to 70% off through Jan 31, 2027, no code needed
 
 Sale prices are shown at each link — no code needed:
 
 - **Player — 111,346 player-games, 32 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/beott
 - **Team — 4,622 games, 56 features:** $19 → $5.99 — https://kmdspark5.gumroad.com/l/pisdro
-- **Extended team — 22,304 games back to 2005-06:** $39 → $11.99 — https://kmdspark5.gumroad.com/l/remvyr
-- **Walk-forward backtest vs closing lines — 3 seasons, 3,216 games:** $12 → $3.99 — https://kmdspark5.gumroad.com/l/ezgogq
+- **Extended team — 22,304 games back to 2005-06:** $39 → $11.99 — https://kmdspark5.gumroad.com/l/remvgn
+- **Walk-forward backtest vs closing lines — 3 seasons, 3,216 games:** $12 → $3.99 — https://kmdspark5.gumroad.com/l/vkoul
 
 Full products include the data dictionary, example notebook and benchmark. Updates through the season; weekly updates currently included. Updated Dec 30, 2026 with games through Dec 28, 2026 (4,622 team games / 111,346 player-games).
 
